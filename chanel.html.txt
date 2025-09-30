@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Chanel</title>
+</head>
+<body>
+  <h1>Chanel</h1>
+  <img src="chanel.jpg" alt="Chanel" width="400">
+  <p>Chanel — ікона класики та стилю. Легендарна "маленька чорна сукня" і дух свободи в кожному образі.</p>
+  <p><a href="index.html">← Назад на головну</a></p>
+</body>
+</html>

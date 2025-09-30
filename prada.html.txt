@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Prada</title>
+</head>
+<body>
+  <h1>Prada</h1>
+  <img src="prada.jpg" alt="Prada" width="400">
+  <p>Prada — поєднання інтелектуального дизайну, мінімалізму та авангардної моди.</p>
+  <p><a href="index.html">← Назад на головну</a></p>
+</body>
+</html>

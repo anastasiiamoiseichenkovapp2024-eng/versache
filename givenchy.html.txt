@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Givenchy</title>
+</head>
+<body>
+  <h1>Givenchy</h1>
+  <img src="givenchy.jpg" alt="Givenchy" width="400">
+  <p>Givenchy — елегантність по-французьки. Класичні лінії, вишуканий стиль та сучасні рішення.</p>
+  <p><a href="index.html">← Назад на головну</a></p>
+</body>
+</html>

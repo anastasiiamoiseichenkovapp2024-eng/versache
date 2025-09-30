@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Dolce & Gabbana</title>
+</head>
+<body>
+  <h1>Dolce & Gabbana</h1>
+  <img src="dolce.jpg" alt="Dolce & Gabbana" width="400">
+  <p>Dolce & Gabbana — бренд, що втілює італійську пристрасть. Яскраві візерунки та стиль з характером.</p>
+  <p><a href="index.html">← Назад на головну</a></p>
+</body>
+</html>

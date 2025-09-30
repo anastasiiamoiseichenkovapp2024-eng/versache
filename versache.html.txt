@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Versace</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <h1>Versace</h1>
+  <img src="../img/versace.jpg" alt="Versace" width="300">
+  <p>
+    Versace — символ італійського гламуру. Відомий своїм яскравим, розкішним стилем, бренд задає моду для зірок та впливових людей усього світу.
+  </p>
+  <a href="../index.html">← Назад</a>
+</body>
+</html>

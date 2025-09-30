@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Топ-5 модних брендів</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Топ-5 модних брендів світу</h1>
+  <div class="brands-list">
+    <a href="brands/versace.html">
+      <img src="img/versace.jpg" alt="Versace">
+      <p>Versace</p>
+    </a>
+
+    <a href="brands/dolce.html">
+      <img src="img/dolce.jpg" alt="Dolce & Gabbana">
+      <p>Dolce & Gabbana</p>
+    </a>
+
+    <a href="brands/givenchy.html">
+      <img src="img/givenchy.jpg" alt="Givenchy">
+      <p>Givenchy</p>
+    </a>
+
+    <a href="brands/chanel.html">
+      <img src="img/chanel.jpg" alt="Chanel">
+      <p>Chanel</p>
+    </a>
+
+    <a href="brands/prada.html">
+      <img src="img/prada.jpg" alt="Prada">
+      <p>Prada</p>
+    </a>
+  </div>
+</body>
+</html>
